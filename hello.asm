@@ -1,6 +1,6 @@
 global main
 main:
-    mov rax, 0x0000000000646c72
+    mov rax, 0x646c72
     push rax
     mov rax, 0x6f77206f6c6c6568
     push rax
